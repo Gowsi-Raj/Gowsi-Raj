@@ -148,16 +148,7 @@ const gowsi = {
 
 ------------------------------------------------------------------------
 
-## 🏆 Achievements & Recognition
 
-- 🥈 **2nd Place – SNS Texperia 2026**
-  - Recognized for **BlockCert – Blockchain-Based Certificate
-    Verification System**.
-- 🥉 **3rd Prize (with cash award) – Problem Solving / Ideation
-  Bootcamp**
-  - Team: **Bug Bashers**.
-  - Organized by CSBS, CSD and IIC, SKCET.
-  - July 2026.
 
 ------------------------------------------------------------------------
 
