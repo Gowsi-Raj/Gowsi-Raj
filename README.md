@@ -52,32 +52,52 @@ const gowsi = {
 
 ------------------------------------------------------------------------
 
+
 ## 🛠️ Tech Stack & Arsenal
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,spring,js,react,nodejs,mongodb,mysql,solidity,linux,git,github,vscode&perline=7" />
+### 💻 Programming & Development
+
+<img src="https://skillicons.dev/icons?i=cpp,python,java,spring,js,react,nodejs,mongodb,mysql,linux,git,github,vscode&perline=7" />
+
+<br />
+
+### ⛓️ Blockchain & Web3 Technologies
+
+<img src="https://img.shields.io/badge/BLOCKCHAIN-Web3-7B3FE4?style=for-the-badge&logo=ethereum&logoColor=white" />
+<img src="https://img.shields.io/badge/SOLIDITY-Smart%20Contracts-363636?style=for-the-badge&logo=solidity&logoColor=white" />
+<img src="https://img.shields.io/badge/GANACHE-Local%20Blockchain-EA6C20?style=for-the-badge" />
+<img src="https://img.shields.io/badge/METAMASK-Web3%20Wallet-E2761B?style=for-the-badge&logo=metamask&logoColor=white" />
+<img src="https://img.shields.io/badge/ETHEREUM-Blockchain-627EEA?style=for-the-badge&logo=ethereum&logoColor=white" />
+
+<br />
+
+### 🛡️ Cybersecurity Tools
+
+<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge" />
 
 </div>
 
 <details>
-<summary>
-<b>📂 Detailed Tech Categories</b>
-</summary>
-
+<summary><b>📂 Detailed Tech Categories</b></summary>
 <br />
 
-| Category        | Technologies & Tools                  |
-|:----------------|:--------------------------------------|
-| Programming     | C++, Python, Java, JavaScript         |
-| Frontend        | HTML5, CSS3, JavaScript, React        |
-| Backend         | Java, Spring Boot, Node.js            |
-| Database        | MongoDB, MySQL                        |
-| Cybersecurity   | Kali Linux, Burp Suite, Nmap, Nessus  |
-| Blockchain      | Solidity, Ethereum, Ganache, MetaMask |
-| Developer Tools | Git, GitHub, VS Code, Postman         |
+| Category | Technologies & Tools |
+|:--|:--|
+| Programming | C++, Python, Java, JavaScript |
+| Frontend | HTML5, CSS3, React |
+| Backend | Java, Spring Boot, Node.js |
+| Database | MongoDB, MySQL |
+| **Blockchain & Web3** | **Solidity, Ethereum, Ganache, MetaMask, Smart Contracts** |
+| Cybersecurity | Kali Linux, Burp Suite, Nmap, Nessus |
+| Developer Tools | Git, GitHub, VS Code, Postman |
 
 </details>
+
 
 ------------------------------------------------------------------------
 
