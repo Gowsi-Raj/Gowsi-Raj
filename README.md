@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gowsi-raj-s-84b93b32b/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gowsi-Raj)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:727724eucy028@skcet.ac.in)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=727724eucy028@skcet.ac.in)
 ![Profile
 Views](https://komarev.com/ghpvc/?username=Gowsi-Raj&label=PROFILE%20VIEWS&color=087EA4&style=for-the-badge)
 
@@ -163,7 +163,7 @@ const gowsi = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gowsi-Raj&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
+<img src="https://gitshine.com/graph?username=Gowsi-Raj&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
@@ -185,7 +185,7 @@ const gowsi = {
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gowsi-raj-s-84b93b32b/)
 [![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gowsi-Raj)
-[![Email](https://img.shields.io/badge/EMAIL-MESSAGE-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:727724eucy028@skcet.ac.in)
+[![Email](https://img.shields.io/badge/EMAIL-MESSAGE-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=727724eucy028@skcet.ac.in)
 
 <br />
 
